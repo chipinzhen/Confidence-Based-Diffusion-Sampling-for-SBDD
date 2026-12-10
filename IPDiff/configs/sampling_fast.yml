@@ -1,0 +1,13 @@
+model:
+  checkpoint: ./pretrained_models/pretrained_ipdiff.pt
+
+sample:
+  seed: 2024
+  num_samples: 100
+  num_steps: 50
+  pos_only: False
+  center_pos_mode: protein
+  sample_num_atoms: prior
+  schedule: coupling_aware
+  beta: 0.0
+  solver: ddim

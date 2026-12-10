@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+
+# Data, checkpoints, and outputs
+data/
+pretrained_models/
+pregen_info/
+outputs*/
+eval_*/
+logs*/
+*.pt
+*.lmdb
+*.lmdb-lock
+*.zip
+*.tar.gz
+*.out
+*.err
